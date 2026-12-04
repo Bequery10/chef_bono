@@ -8,7 +8,7 @@
 https://bequery10.github.io/Chef_Bono_Page/
 ---
 ### Working demo
-https://drive.google.com/drive/folders/1fre5aBsfSW_k5JrugfHCQET9anAuy0ll?usp=sharing
+https://drive.google.com/file/d/1E-8kFdZgwERSzMStvaPTZKhoypq3Ynhr/view?usp=sharing
 ---
 
 PS: This is a graduation project for TED university.
